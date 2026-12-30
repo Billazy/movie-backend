@@ -1,4 +1,3 @@
-
 # MovieLens API
 
 Bienvenue dans l’API **MovieLens** – une API RESTful développée avec **FastAPI** pour explorer la base de données MovieLens. Elle vous permet d'interroger des informations sur les films, les évaluations, les utilisateurs, les tags et les liens vers des bases de données externes (IMDB, TMDB).
@@ -15,7 +14,7 @@ Bienvenue dans l’API **MovieLens** – une API RESTful développée avec **Fas
 
 ## Prérequis
 
-- Python = 3.15.2
+- Python >= 3.15.2
 - Un client HTTP comme `httpx` ou `requests`
 
 Installation rapide de `httpx` :
