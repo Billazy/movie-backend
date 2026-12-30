@@ -320,3 +320,7 @@ with SessionLocal() as db:
 #Pour éviter de conserver les modifications pendant un test, SQLAlchemy permet d'utiliser une transaction avec rollback().
 
 
+#%%
+
+
+
