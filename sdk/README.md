@@ -6,7 +6,7 @@ Conçu pour les **Data Analysts**, **Data Scientists** et développeurs Python, 
 
 Le SDK s'appuie sur **Pydantic** pour la validation et la structuration des données, et propose une intégration avec **Pandas** pour faciliter l'analyse et la manipulation des données.
 
-[![PyPI version](https://img.shields.io/pypi/v/billazy-movielens-client.svg?v=3)](https://pypi.org/project/billazy-movielens-client/) [![Python](https://img.shields.io/pypi/pyversions/billazy-movielens-client.svg)](https://pypi.org/project/billazy-movielens-client/) [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](https://opensource.org/licenses/MIT)
+[![PyPI version](https://img.shields.io/badge/pypi%20package-0.0.6-brightgreen.svg)](https://pypi.org/project/billazy-movielens-client/) [![Python](https://img.shields.io/pypi/pyversions/billazy-movielens-client.svg)](https://pypi.org/project/billazy-movielens-client/) [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](https://opensource.org/licenses/MIT)
 
 ---
 
@@ -21,7 +21,7 @@ pip install billazy-movielens-client
 Pour installer une version précise :
 
 ```bash
-pip install billazy-movielens-client==0.0.4
+pip install billazy-movielens-client==0.0.5
 ```
 
 **Dépendances principales :**
@@ -244,4 +244,4 @@ Ce projet est distribué sous licence **MIT**.
 - **API Render :** https://movie-backend-mvwv.onrender.com
 - **Documentation interactive de l'API :** https://movie-backend-mvwv.onrender.com/docs
 - **Package PyPI :** https://pypi.org/project/billazy-movielens-client/
-- **Version 0.0.4 :** https://pypi.org/project/billazy-movielens-client/0.0.4/
+- **Version 0.0.6 :** https://pypi.org/project/billazy-movielens-client/0.0.6/

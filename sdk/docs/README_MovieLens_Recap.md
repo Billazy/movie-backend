@@ -152,7 +152,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "billazy-movielens-client"
-version = "0.0.1"
+version = "0.0.5"
 description = "Python SDK for the MovieLens API"
 readme = "README.md"
 requires-python = ">=3.10"
@@ -231,8 +231,8 @@ py -m twine check dist/*
 
 La validation a réussi pour les deux distributions de la version 0.0.1 :
 
-- `billazy_movielens_client-0.0.1-py3-none-any.whl`
-- `billazy_movielens_client-0.0.1.tar.gz`
+- `billazy_movielens_client-0.0.5-py3-none-any.whl`
+- `billazy_movielens_client-0.0.5.tar.gz`
 
 Le contenu du wheel a bien inclus le module `movies_sdk` et ses fichiers
 Python.
@@ -335,7 +335,7 @@ Le package est publié sous les informations suivantes :
 ---
 
   Nom PyPI          `billazy-movielens-client`
-  Version publiée   `0.0.1`
+  Version publiée   `0.0.5`
   Module Python     `movies_sdk`
   Dépôt             PyPI
 
@@ -352,7 +352,7 @@ https://pypi.org/project/billazy-movielens-client/0.0.1/
 Pour installer exactement la version publiée :
 
 ```powershell
-pip install billazy-movielens-client==0.0.1
+pip install billazy-movielens-client==0.0.5
 ```
 
 Pour installer la dernière version disponible :
@@ -427,7 +427,7 @@ Avant de publier une nouvelle version :
 2. Vérifier les imports et les dépendances.
 3. Tester le SDK dans un environnement virtuel propre.
 4. Mettre à jour la version dans `pyproject.toml` (par exemple
-   `0.0.2`).
+   `0.0.5`).
 5. Supprimer les anciennes distributions locales.
 6. Reconstruire avec `py -m build`.
 7. Vérifier avec `py -m twine check dist/*`.
@@ -440,7 +440,7 @@ Exemple pour préparer une version ultérieure :
 ```toml
 [project]
 name = "billazy-movielens-client"
-version = "0.0.2"
+version = "0.0.5"
 ```
 
 PyPI n'autorise pas de remplacer une distribution déjà publiée avec le
@@ -479,6 +479,6 @@ Installation avec `pip`             Commande préparée ; test
                                       indépendant à effectuer
 ---------------------------------------------------------------
 
-**Publication confirmée :** `billazy-movielens-client==0.0.1`
+**Publication confirmée :** `billazy-movielens-client==0.0.5`
 
-**Page PyPI :** https://pypi.org/project/billazy-movielens-client/0.0.1/
+**Page PyPI :** https://pypi.org/project/billazy-movielens-client/0.0.5/
